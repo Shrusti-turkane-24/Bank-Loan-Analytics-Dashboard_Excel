@@ -1,5 +1,4 @@
-# Bank-Loan-Analytics-Dashboard_Excel
-Bank Loan Data Analysis and Interactive Excel Dashboard
+
 # Bank Loan Analytics Dashboard
 
 ## Project Overview
